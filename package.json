@@ -1,0 +1,9 @@
+{
+  "name": "scamalytics-simple-vercel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simple Scamalytics IP checker for Vercel, no Next.js required.",
+  "engines": {
+    "node": "20.x"
+  }
+}
